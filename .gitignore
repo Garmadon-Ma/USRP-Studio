@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+/data/
+/captures/
+/connection_profile.json
+/build/
+/dist/
+*.log

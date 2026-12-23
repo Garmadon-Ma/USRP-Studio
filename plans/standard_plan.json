@@ -1,0 +1,38 @@
+{
+  "name": "PSK / QAM 标准采集计划",
+  "rates": [
+    20000,
+    400000,
+    1000000
+  ],
+  "modulations": [
+    "8PSK",
+    "16PSK",
+    "BPSK",
+    "QPSK",
+    "16QAM",
+    "64QAM"
+  ],
+  "distances": [
+    1,
+    5
+  ],
+  "repetitions": 10,
+  "duration": 20.0,
+  "carrier": 900000000.0,
+  "sps": 16,
+  "alpha": 0.5,
+  "filter_span": 4,
+  "pn_order": 13,
+  "tx_peak": 0.65,
+  "gains": {
+    "1": {
+      "tx": 0.0,
+      "rx": 0.0
+    },
+    "5": {
+      "tx": 0.0,
+      "rx": 0.0
+    }
+  }
+}

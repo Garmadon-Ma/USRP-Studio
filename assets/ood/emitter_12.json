@@ -1,0 +1,31 @@
+{
+  "MSP": {
+    "threshold": 0.9997637291268654,
+    "auroc": 0.9992916692534878,
+    "id_accept": 0.9397344591178792,
+    "ood_reject": 1.0,
+    "ood_by_class": [
+      1.0,
+      1.0
+    ]
+  },
+  "EBO": {
+    "threshold": 8.925745195482476,
+    "auroc": 0.9997964984789491,
+    "id_accept": 0.9441069258809235,
+    "ood_reject": 1.0,
+    "ood_by_class": [
+      1.0,
+      1.0
+    ]
+  },
+  "task": "emitter",
+  "epoch": 12,
+  "sha256": "678deaedca34124d3503a2b1b4b795e77df302bbbc467069576b62e423d03181",
+  "ood_manifest": "bee4714b4382a7e699f4ee38e568e02bad8c94fea46efa5f149413c5ebd96bd5",
+  "counts": {
+    "ood": 200,
+    "val": 113961,
+    "test": 112751
+  }
+}

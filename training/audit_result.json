@@ -1,0 +1,25 @@
+{
+  "manifest_sha256": "669c2d82e514c629eb842ad5b450f67c81e66b9a5c228d5529d1e58e7593b934",
+  "sets": {
+    "train": {
+      "recordings": 287,
+      "samples": 1999759,
+      "unique": 1999759
+    },
+    "val": {
+      "recordings": 96,
+      "samples": 670352,
+      "unique": 670352
+    },
+    "test": {
+      "recordings": 96,
+      "samples": 676096,
+      "unique": 676096
+    }
+  },
+  "overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  }
+}

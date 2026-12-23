@@ -1,0 +1,52 @@
+[
+  {
+    "fixture": "rrc_diagram.py",
+    "source_transliteration": "07-LabVIEW-Reference\\xml\\mod_Filter_Taps_-_Square_Root_Raised_Cosine-a64df41e\\transliteration.py",
+    "source_sha256": "c4a30fc6d53a13c421a5105e5ddd13fc041f2e7f428143005e6d3da6e66355c5",
+    "manual_changes": [],
+    "ni_runtime_executed": false
+  },
+  {
+    "fixture": "pn_diagram.py",
+    "source_transliteration": "07-LabVIEW-Reference\\xml\\mod_Calcuate_PN_Bits_Galois-d57bcd8e\\transliteration.py",
+    "source_sha256": "ac4ee5ff9362e14751315d1717ca9c2d9b7ba2ab461cc716f577a76e56c6e5cf",
+    "manual_changes": [
+      "Added explicit U32 overflow coercion shown by original XML type descriptors; generator omitted it on Add."
+    ],
+    "ni_runtime_executed": false
+  },
+  {
+    "fixture": "psk_map_diagram.py",
+    "manual_changes": [
+      "Input validation/error passthrough replaced by valid-input stubs; fixed code-generator Search 1D Array loop variable shadowing to match original wire target."
+    ],
+    "ni_runtime_executed": false,
+    "source_transliteration": "07-LabVIEW-Reference\\xml\\MT_Generate_PSK_Symbol_Map-434a79e1\\transliteration.py",
+    "source_sha256": "6b5e91f1ccbcfa53ecfb13fd8e34a31c8014287089d1cae84ea1532f6b294b8a",
+    "source_vi_sha256": "434a79e1d8320a7cde260a95af5ba3332101c9704a216e9215991b35088f08ef"
+  },
+  {
+    "fixture": "qam_map_diagram.py",
+    "manual_changes": [
+      "Input validation/error passthrough replaced by valid-input stubs; decoded complex zero literal as 0j."
+    ],
+    "ni_runtime_executed": false,
+    "source_transliteration": "07-LabVIEW-Reference\\xml\\MT_Generate_QAM_Symbol_Map-c8415cdc\\transliteration.py",
+    "source_sha256": "d618ca9b5c88bdbec3f53e73e3f1a5c8b568c766cb9029a45faaeff7f03dbff7",
+    "source_vi_sha256": "c8415cdcc5b9dda2d443e9dcdd338be77da0801751937b026c5303b7b578a0a5"
+  },
+  {
+    "fixture": "modulation_native_vectors.npz",
+    "source": "NI Modulation Toolkit 25.5.0 offline runtime-core package",
+    "dll_sha256": {
+      "nilvamt.dll": "068b442dcb4e89db17c188b9f73e6afa1c62b4aa2512a2f3aa295e86e12bbc6f",
+      "nilvdmt.dll": "d5262d71f4e5fa3e4e3a489c3b16e22c8e3e98c22691c7873c5555f6d865ae50"
+    },
+    "method": "Called isolated vendor numerical functions against synthetic I/Q. An in-process allocator adapter supplied the LabVIEW array layout. No VIs, drivers or radio sessions were started. The fractional probe received the coefficients reconstructed from the original VI diagram; it verifies the native kernel at the provided offsets.",
+    "functions": [
+      "FractionalResample",
+      "symbolDetect"
+    ],
+    "scope": "Same-rate reset without flush; QAM detector reset and continuation with empty sync sequence; no DLL required in tests or in the application."
+  }
+]

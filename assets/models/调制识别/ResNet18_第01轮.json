@@ -1,0 +1,82 @@
+{
+  "task": "modulation",
+  "kind": "recovered",
+  "architecture": "ResNet18-1D",
+  "seed": 1024,
+  "device": "NVIDIA A800 80GB PCIe",
+  "labels": [
+    "BPSK",
+    "QPSK",
+    "8PSK",
+    "16PSK",
+    "16QAM",
+    "64QAM"
+  ],
+  "manifest_sha256": "669c2d82e514c629eb842ad5b450f67c81e66b9a5c228d5529d1e58e7593b934",
+  "batch": 1024,
+  "epochs": 1,
+  "validation": [
+    0.9976717233657837
+  ],
+  "lr": 0.002,
+  "transmitters": [
+    "T6"
+  ],
+  "train": 249948,
+  "val": 84183,
+  "schedule_epochs": 6,
+  "best_epoch": 1,
+  "test": 82262,
+  "accuracy": 0.9975444312076049,
+  "confusion": [
+    [
+      13421,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      14947,
+      8,
+      0,
+      1,
+      16
+    ],
+    [
+      0,
+      0,
+      15058,
+      8,
+      1,
+      25
+    ],
+    [
+      1,
+      0,
+      3,
+      14565,
+      29,
+      21
+    ],
+    [
+      0,
+      0,
+      4,
+      0,
+      12004,
+      77
+    ],
+    [
+      0,
+      0,
+      6,
+      0,
+      0,
+      12065
+    ]
+  ],
+  "model_sha256": "96dfb8aad376e537071bd573aed0a1bc847d6adb0063e8c2f92fb038712d12f5"
+}

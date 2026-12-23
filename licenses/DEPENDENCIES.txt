@@ -1,0 +1,19 @@
+numpy 1.26.4: 4 license/notice files
+scipy 1.17.1: 5 license/notice files
+PySide6-Essentials 6.8.3: 1 license/notice files
+PySide6-Addons 6.8.3: 1 license/notice files
+shiboken6 6.8.3: 1 license/notice files
+pyqtgraph 0.14.0: 2 license/notice files
+pyqtdarktheme 2.1.0: 1 license/notice files
+darkdetect 0.7.1: 1 license/notice files
+threadpoolctl 3.6.0: 1 license/notice files
+PyInstaller 6.20.0: 1 license/notice files
+
+Dependency versions are pinned in the source requirements.txt.
+Qt/PySide: https://www.qt.io/qt-for-python
+NumPy: https://numpy.org/
+SciPy: https://scipy.org/
+pyqtgraph: https://www.pyqtgraph.org/
+PyInstaller: https://pyinstaller.org/
+Microsoft runtime DLLs are supplied by the installed official PySide6 wheel.
+NI driver binaries and Windows font files are not redistributed.

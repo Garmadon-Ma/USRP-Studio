@@ -1,0 +1,58 @@
+{
+  "groups": [
+    {
+      "name": "添加任务",
+      "rates": [
+        400000
+      ],
+      "modulations": [
+        "QPSK"
+      ],
+      "distances": [
+        1
+      ],
+      "repetitions": 1,
+      "duration": 2.0,
+      "carrier": 900000000.0,
+      "sps": 16,
+      "alpha": 0.5,
+      "filter_span": 4,
+      "pn_order": 13,
+      "tx_peak": 0.65,
+      "gains": {
+        "1": {
+          "tx": 12.0,
+          "rx": 5.0
+        }
+      },
+      "settle_seconds": 1.0
+    },
+    {
+      "name": "添加任务",
+      "rates": [
+        400000
+      ],
+      "modulations": [
+        "8PSK"
+      ],
+      "distances": [
+        1
+      ],
+      "repetitions": 1,
+      "duration": 2.0,
+      "carrier": 900000000.0,
+      "sps": 16,
+      "alpha": 0.5,
+      "filter_span": 4,
+      "pn_order": 13,
+      "tx_peak": 0.65,
+      "gains": {
+        "1": {
+          "tx": 12.0,
+          "rx": 5.0
+        }
+      },
+      "settle_seconds": 1.0
+    }
+  ]
+}

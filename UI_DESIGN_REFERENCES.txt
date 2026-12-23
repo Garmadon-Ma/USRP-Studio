@@ -1,0 +1,26 @@
+USRP Studio 0.1.8 UI references
+
+PyQtDarkTheme 2.1.0 (MIT) — actual dark-theme foundation used by this release.
+https://github.com/5yutan5/PyQtDarkTheme
+Pinned dependency: pyqtdarktheme==2.1.0, darkdetect==0.7.1.
+Installed dependency license notices are included in the portable licenses folder.
+
+PyQt-Fluent-Widgets — reviewed as a reference for restrained Qt navigation and control hierarchy.
+https://github.com/zhiyiYo/PyQt-Fluent-Widgets
+Its source code and assets are not copied into this application.
+
+Qt-Material — reviewed as another Qt/PySide6 UI option.
+https://github.com/UN-GCPDS/qt-material
+
+The user's supplied Codex screenshot is the visual reference for the charcoal palette,
+subtle rounded surfaces and restrained purple accents. The application layout and single-condition / batch-scan
+controls and small stroke icons are implemented in this project's own Qt code.
+Single mode has one modulation dropdown, an entered rate and an editable distance/gain row.
+Scanning uses modulation checkboxes, entered rates and add/remove distance/gain rows.
+
+Rate validation references:
+NI: The Master Clock Rate of NI USRP-292x and NI USRP-293x (100MHz).
+https://knowledge.ni.com/KnowledgeArticleDetails?id=kA0VU0000001Za10AE&l=en-US
+Ettus UHD: General Application Notes, Sample rate notes (integer divisors and parity constraints).
+https://files.ettus.com/manual/page_general.html
+The existing tenfold conversion is reused for supported low rates. NI exact readback remains required.

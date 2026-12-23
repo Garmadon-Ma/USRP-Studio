@@ -1,0 +1,12 @@
+2.6.0+cu124 NVIDIA A800 80GB PCIe emitter Namespace(root=PosixPath('bpsk_data'), out=PosixPath('epoch1_0213'), task='emitter', batch=1024, epochs=12, stop_after=1, lr=0.002)
+emitter train 342969 segments 48 recordings
+emitter val 114985 segments 16 recordings
+1 1 335 0.68 0.115234375 1.6 GiB
+1 10 335 1.77 0.32626953125 1.6 GiB
+1 40 335 5.72 0.49638671875 1.6 GiB
+1 100 335 13.67 0.6534375 1.6 GiB
+1 200 335 27.02 0.779853515625 1.6 GiB
+1 300 335 39.24 0.8358365885416666 1.6 GiB
+epoch 1 loss 0.3787209084494517 train 0.849852319014255 val 0.8849849700927734 seconds 48.2
+emitter test 113775 segments 16 recordings
+complete emitter 1 0.8857393860816956 [[14501, 0, 0, 25, 440, 1, 2, 0], [0, 12013, 9, 218, 3, 214, 1029, 577], [0, 0, 14259, 3, 11, 0, 0, 1], [0, 6, 1, 8556, 3021, 1816, 16, 7], [5, 2, 3, 235, 13120, 263, 102, 23], [14, 3, 6, 506, 539, 13645, 40, 21], [0, 2021, 20, 87, 15, 135, 11679, 170], [0, 1015, 5, 1, 2, 25, 342, 13002]]

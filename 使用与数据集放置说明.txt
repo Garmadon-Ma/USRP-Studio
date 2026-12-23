@@ -1,0 +1,41 @@
+﻿USRP Studio 0.2.29  |  Windows 64 位使用说明
+
+只用本软件
+1. 解压本项目包。打开 USRP Studio 0.2.29 文件夹，找到 USRPStudio.exe。
+2. 将“04 共用数据集.zip”中的 data 文件夹解压到 USRPStudio.exe 所在目录。
+3. 确认下面两个相对路径都存在，再双击 USRPStudio.exe。盘符、用户名可以不同。
+   USRP Studio 0.2.29\USRPStudio.exe
+   USRP Studio 0.2.29\data\USRPStudio_Recovered_1024\manifest.json
+   如果解压工具额外创建了“04 共用数据集”文件夹，将里面的 data 移到 EXE 旁。避免 data\data 两层嵌套。
+
+三个软件共用一份数据
+先解压 01，进入解压出的 USRP Studio 0.2.29 文件夹。
+将 02、03、04 的压缩包内容都解压到这个文件夹内，保留各自的目录结构。
+完成后的布局如下。
+
+USRP Studio 0.2.29\
+    USRPStudio.exe
+    _internal\
+    source\
+    USRP 采集\
+        USRP 采集.exe
+        _internal\
+        source\
+    USRP 识别\
+        USRP 识别.exe
+        _internal\
+        source\
+    data\
+        USRPStudio_Recovered_1024\
+            manifest.json
+            test\
+            train\
+            val\
+            识别切片\
+
+请各自保留三个软件的 _internal 和 source 文件夹。两个独立版也会查找上一级的 data 文件夹。
+仅使用 02 和 03 时，把 02、03、04 的内容解压到同一个空目录，让 USRP 采集、USRP 识别、data 三个文件夹并列即可。
+
+数据包用于在采集页浏览本地切片、在识别页选择已知类和未知类样本。不要改名或拆开子目录。建议使用支持 ZIP64 和中文文件名的解压工具。
+程序包内含 Python 源码和运行环境。运行 EXE 无需另装 Python。硬件收发需要另行配置 NI-USRP 驱动和设备网络。双机控制请自行设置双方一致的密钥。
+项目包未附本机采集记录、控制密钥和开发用测试样本。部分源码测试依赖额外参考样本。

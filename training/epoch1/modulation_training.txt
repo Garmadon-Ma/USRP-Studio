@@ -1,0 +1,11 @@
+2.6.0+cu124 NVIDIA A800 80GB PCIe modulation Namespace(root=PosixPath('.'), out=PosixPath('epoch1_0213'), task='modulation', batch=1024, epochs=6, stop_after=1, lr=0.002)
+modulation train 249948 segments 36 recordings
+modulation val 84183 segments 12 recordings
+1 1 245 0.7 0.158203125 1.6 GiB
+1 10 245 1.82 0.64619140625 1.6 GiB
+1 40 245 5.56 0.8796142578125 1.6 GiB
+1 100 245 13.3 0.949150390625 1.6 GiB
+1 200 245 26.13 0.9732763671875 1.6 GiB
+epoch 1 loss 0.06041011217833309 train 0.9777713764463009 val 0.9976717233657837 seconds 38.24
+modulation test 82262 segments 12 recordings
+complete modulation 1 0.9975444078445435 [[13421, 0, 0, 0, 0, 2], [0, 14947, 8, 0, 1, 16], [0, 0, 15058, 8, 1, 25], [1, 0, 3, 14565, 29, 21], [0, 0, 4, 0, 12004, 77], [0, 0, 6, 0, 0, 12065]]
